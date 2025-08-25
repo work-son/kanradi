@@ -1,0 +1,17 @@
+
+[
+  {
+    "id": "kbs1",
+    "name": "KBS 1 Radio",
+    "logo": "assets/images/kbs1.png",
+    "stream": "https://example.com/kbs1.m3u8",
+    "desc_jp": "ニュースや時事番組が中心のKBSラジオ第1放送です。"
+  },
+  {
+    "id": "mbcfm4u",
+    "name": "MBC FM4U",
+    "logo": "assets/images/mbc_fm4u.png",
+    "stream": "https://example.com/mbcfm4u.m3u8",
+    "desc_jp": "音楽とトークのMBC FM4U。韓国の若者に人気のラジオです。"
+  }
+]

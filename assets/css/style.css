@@ -1,0 +1,30 @@
+
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: #f7f7f7;
+  color: #333;
+}
+header {
+  padding: 1em;
+  background-color: #e53935;
+  color: white;
+}
+main {
+  padding: 1em;
+}
+.station {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin: 1em auto;
+  padding: 1em;
+  max-width: 400px;
+}
+.station img {
+  max-width: 100px;
+}
+audio {
+  width: 100%;
+  margin-top: 1em;
+}
